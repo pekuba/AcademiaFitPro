@@ -1,5 +1,12 @@
+package view;
 import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
+
+import crudBD.ExercicioCrudBD;
+import crudBD.TreinoCrudBD;
+import model.Exercicio;
+import model.Treino;
+
 import java.awt.*;
 import java.awt.event.*;
 import java.util.List;

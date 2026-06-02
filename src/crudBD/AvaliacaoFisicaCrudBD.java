@@ -1,6 +1,10 @@
+package crudBD;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
+
+import model.AvaliacaoFisica;
+import util.ConnFactory;
 
 public class AvaliacaoFisicaCrudBD {
 

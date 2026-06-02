@@ -1,4 +1,9 @@
+package view;
 import javax.swing.*;
+
+import crudBD.ExercicioCrudBD;
+import model.Exercicio;
+
 import java.awt.*;
 import java.awt.event.*;
 

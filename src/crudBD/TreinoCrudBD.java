@@ -1,6 +1,10 @@
+package crudBD;
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;
+
+import model.Treino;
+import util.ConnFactory;
 
 public class TreinoCrudBD {
 

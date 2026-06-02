@@ -1,4 +1,9 @@
+package view;
 import javax.swing.*;
+
+import crudBD.UsuarioCrudBD;
+import model.Usuario;
+
 import java.awt.*;
 import java.awt.event.*;
 

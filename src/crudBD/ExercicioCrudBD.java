@@ -1,5 +1,10 @@
+package crudBD;
 import java.sql.*;
 import java.util.*;
+
+import model.Exercicio;
+import model.Treino;
+import util.ConnFactory;
 
 public class ExercicioCrudBD {
 

@@ -1,3 +1,4 @@
+package model;
 public class Exercicio {
     private int id;
     private String nome;

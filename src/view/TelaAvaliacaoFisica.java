@@ -1,4 +1,9 @@
+package view;
 import javax.swing.*;
+
+import crudBD.AvaliacaoFisicaCrudBD;
+import model.AvaliacaoFisica;
+
 import java.awt.*;
 import java.awt.event.*;
 import java.time.LocalDate;

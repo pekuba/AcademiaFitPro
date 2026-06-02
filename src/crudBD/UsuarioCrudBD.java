@@ -1,4 +1,8 @@
+package crudBD;
 import java.sql.*;
+
+import model.Usuario;
+import util.ConnFactory;
 
 public class UsuarioCrudBD {
 

@@ -1,4 +1,11 @@
+package view;
 import javax.swing.*;
+
+import crudBD.ExercicioCrudBD;
+import crudBD.TreinoCrudBD;
+import model.Exercicio;
+import model.Treino;
+
 import java.awt.*;
 import java.awt.event.*;
 import java.time.LocalDate;
