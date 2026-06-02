@@ -1,0 +1,20 @@
+# Arquivos compilados Java
+*.class
+
+# Pastas geradas
+bin/
+build/
+dist/
+target/
+
+# Configurações locais
+.vscode/
+.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
